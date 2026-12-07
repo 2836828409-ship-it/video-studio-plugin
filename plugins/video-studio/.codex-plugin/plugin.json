@@ -1,0 +1,14 @@
+{
+  "name": "video-studio",
+  "version": "0.1.7",
+  "description": "从参考片独立重建 AE 镜头，调校原生、Sapphire 和 BCC 效果，搜索并试合成叠层，按原速及局部画面验收。",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "requires_local_executor": true,
+  "interface": {
+    "displayName": "视频制作台",
+    "shortDescription": "从参考片到成片，保留可编辑的 AE 运动曲线",
+    "category": "Productivity",
+    "defaultPrompt": ["按参考片独立重建可编辑的 AE 镜头并出成片。匹配构图、空间和动作曲线，主动调试原生或外置效果，搜索并试合成缺失叠层，最后原速验片。"]
+  }
+}

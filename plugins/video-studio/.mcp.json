@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "studio-ae": {
+      "command": "node",
+      "cwd": ".",
+      "args": ["./mcp/launch-ae.cjs"],
+      "env_vars": ["LOCALAPPDATA", "AE_MCP_ENTRY", "AE_BRIDGE_PORT", "FFMPEG"]
+    }
+  }
+}
